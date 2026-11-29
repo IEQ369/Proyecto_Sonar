@@ -57,7 +57,7 @@ Requisitos: Node.js y npm.
     npm run experiment:e002
     npm run experiments
 
-`npm test` verifica contratos lógicos y simulaciones deterministas sin requerir dos dispositivos. E001 estudia mensajes y E002 documenta defectos históricos del protocolo de archivos. `npm run experiments` ejecuta además E003 (regiones de decisión), E004 (robustez), E005 (comparación con un mapa candidato) E006 (tamaño de FFT y zona muerta) y E008 (protocolo de archivos V2). Cada envío se verifica en GitHub Actions con Node 22 y 24. Algunos tests imprimen conflictos conocidos de frecuencias: esos mensajes son evidencia de problemas pendientes, no fallos de la suite.
+`npm test` verifica contratos lógicos y simulaciones deterministas sin requerir dos dispositivos. E001 estudia mensajes y E002 documenta defectos históricos del protocolo de archivos. `npm run experiments` ejecuta además E003 (regiones de decisión), E004 (robustez), E005 (comparación con un mapa candidato) E006 (tamaño de FFT y zona muerta), E008 (protocolo de archivos V2) y E009 (forma de onda). Cada envío se verifica en GitHub Actions con Node 22 y 24. Algunos tests imprimen conflictos conocidos de frecuencias: esos mensajes son evidencia de problemas pendientes, no fallos de la suite.
 
 Los resultados y su interpretación están en [docs/experiments](docs/experiments/README.md). Los tests se conservan porque permiten detectar regresiones y sostener las afirmaciones técnicas del proyecto.
 

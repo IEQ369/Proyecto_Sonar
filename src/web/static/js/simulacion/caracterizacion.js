@@ -457,7 +457,7 @@ export function observarTono(opciones) {
     const tono = generarMuestrasOnda({
         frecuencia: opciones.frecuenciaHz,
         duracion,
-        tipo: 'sine',
+        tipo: opciones.tipo ?? 'sine',
         amplitud: opciones.amplitud ?? 0.1,
         sampleRate,
         fadeTime: opciones.fadeTime ?? 0.004

@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "experimentId": "E009",
+  "titulo": "Forma de onda: decodificación y energía audible",
+  "alcance": "Simulación digital determinista. Mide la señal que genera el software; el altavoz puede añadir distorsión propia.",
+  "configuracion": {
+    "rmsComun": 0.0707,
+    "amplitudRuido": 0.05,
+    "limiteAudibleHz": 18000,
+    "fftEspectro": 16384
+  },
+  "formas": {
+    "sine": {
+      "nombre": "senoidal",
+      "porTasa": {
+        "44100": {
+          "amplitudDePico": 0.1,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 35,
+              "total": 38,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 175,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 135,
+              "total": 190,
+              "tasaErrorSimbolo": 0.2895
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 77,
+              "total": 190,
+              "tasaErrorSimbolo": 0.5947
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 24,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8737
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -148.2,
+              "componenteAudibleMasFuerteHz": 17999,
+              "componenteAudibleMasFuerteDb": -164.8
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -156,
+              "componenteAudibleMasFuerteHz": 14699,
+              "componenteAudibleMasFuerteDb": -159.7
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -153.2,
+              "componenteAudibleMasFuerteHz": 14600,
+              "componenteAudibleMasFuerteDb": -170.2
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -155.5,
+              "componenteAudibleMasFuerteHz": 2099,
+              "componenteAudibleMasFuerteDb": -161.6
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -153.2,
+              "componenteAudibleMasFuerteHz": 10401,
+              "componenteAudibleMasFuerteDb": -170.2
+            }
+          ]
+        },
+        "48000": {
+          "amplitudDePico": 0.1,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 38,
+              "total": 38,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 190,
+              "total": 190,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 152,
+              "total": 190,
+              "tasaErrorSimbolo": 0.2
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 97,
+              "total": 190,
+              "tasaErrorSimbolo": 0.4895
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 33,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8263
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -139.5,
+              "componenteAudibleMasFuerteHz": 17997,
+              "componenteAudibleMasFuerteDb": -155
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -153.6,
+              "componenteAudibleMasFuerteHz": 8399,
+              "componenteAudibleMasFuerteDb": -160.8
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -155.5,
+              "componenteAudibleMasFuerteHz": 3999,
+              "componenteAudibleMasFuerteDb": -158.5
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -152,
+              "componenteAudibleMasFuerteHz": 3000,
+              "componenteAudibleMasFuerteDb": -155.3
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -154.2,
+              "componenteAudibleMasFuerteHz": 9999,
+              "componenteAudibleMasFuerteDb": -160
+            }
+          ]
+        }
+      }
+    },
+    "square": {
+      "nombre": "cuadrada",
+      "porTasa": {
+        "44100": {
+          "amplitudDePico": 0.0707,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 35,
+              "total": 38,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 175,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 98,
+              "total": 190,
+              "tasaErrorSimbolo": 0.4842
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 42,
+              "total": 190,
+              "tasaErrorSimbolo": 0.7789
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 14,
+              "total": 190,
+              "tasaErrorSimbolo": 0.9263
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 18.1,
+              "audibleRespectoADatosDb": -6.6,
+              "componenteAudibleMasFuerteHz": 11399,
+              "componenteAudibleMasFuerteDb": -12.4
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 18.38,
+              "audibleRespectoADatosDb": -6.5,
+              "componenteAudibleMasFuerteHz": 14699,
+              "componenteAudibleMasFuerteDb": -13.1
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 18.41,
+              "audibleRespectoADatosDb": -6.5,
+              "componenteAudibleMasFuerteHz": 15900,
+              "componenteAudibleMasFuerteDb": -12
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 9.58,
+              "audibleRespectoADatosDb": -9.7,
+              "componenteAudibleMasFuerteHz": 16801,
+              "componenteAudibleMasFuerteDb": -17.9
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 0.49,
+              "audibleRespectoADatosDb": -23.1,
+              "componenteAudibleMasFuerteHz": 17899,
+              "componenteAudibleMasFuerteDb": -41.8
+            }
+          ]
+        },
+        "48000": {
+          "amplitudDePico": 0.0707,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 38,
+              "total": 38,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 189,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0053
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 112,
+              "total": 190,
+              "tasaErrorSimbolo": 0.4105
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 57,
+              "total": 190,
+              "tasaErrorSimbolo": 0.7
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 17,
+              "total": 190,
+              "tasaErrorSimbolo": 0.9105
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 17.23,
+              "audibleRespectoADatosDb": -6.8,
+              "componenteAudibleMasFuerteHz": 7500,
+              "componenteAudibleMasFuerteDb": -12
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 17.6,
+              "audibleRespectoADatosDb": -6.7,
+              "componenteAudibleMasFuerteHz": 10799,
+              "componenteAudibleMasFuerteDb": -12.7
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 18.26,
+              "audibleRespectoADatosDb": -6.5,
+              "componenteAudibleMasFuerteHz": 12000,
+              "componenteAudibleMasFuerteDb": -13.9
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 17.89,
+              "audibleRespectoADatosDb": -6.6,
+              "componenteAudibleMasFuerteHz": 15000,
+              "componenteAudibleMasFuerteDb": -12
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 11.01,
+              "audibleRespectoADatosDb": -9.1,
+              "componenteAudibleMasFuerteHz": 17997,
+              "componenteAudibleMasFuerteDb": -16.6
+            }
+          ]
+        }
+      }
+    },
+    "triangle": {
+      "nombre": "triangular",
+      "porTasa": {
+        "44100": {
+          "amplitudDePico": 0.1225,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 35,
+              "total": 38,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 175,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 140,
+              "total": 190,
+              "tasaErrorSimbolo": 0.2632
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 84,
+              "total": 190,
+              "tasaErrorSimbolo": 0.5579
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 28,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8526
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 1.44,
+              "audibleRespectoADatosDb": -18.3,
+              "componenteAudibleMasFuerteHz": 11399,
+              "componenteAudibleMasFuerteDb": -21.9
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 1.82,
+              "audibleRespectoADatosDb": -17.3,
+              "componenteAudibleMasFuerteHz": 14699,
+              "componenteAudibleMasFuerteDb": -21.2
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 1.45,
+              "audibleRespectoADatosDb": -18.3,
+              "componenteAudibleMasFuerteHz": 15900,
+              "componenteAudibleMasFuerteDb": -21.6
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 0.27,
+              "audibleRespectoADatosDb": -25.7,
+              "componenteAudibleMasFuerteHz": 16801,
+              "componenteAudibleMasFuerteDb": -31
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 0,
+              "audibleRespectoADatosDb": -64.4,
+              "componenteAudibleMasFuerteHz": 17999,
+              "componenteAudibleMasFuerteDb": -79.1
+            }
+          ]
+        },
+        "48000": {
+          "amplitudDePico": 0.1223,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 38,
+              "total": 38,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 190,
+              "total": 190,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 148,
+              "total": 190,
+              "tasaErrorSimbolo": 0.2211
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 87,
+              "total": 190,
+              "tasaErrorSimbolo": 0.5421
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 21,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8895
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 1.44,
+              "audibleRespectoADatosDb": -18.3,
+              "componenteAudibleMasFuerteHz": 7500,
+              "componenteAudibleMasFuerteDb": -21.4
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 1.45,
+              "audibleRespectoADatosDb": -18.3,
+              "componenteAudibleMasFuerteHz": 10799,
+              "componenteAudibleMasFuerteDb": -22.1
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 2.26,
+              "audibleRespectoADatosDb": -16.4,
+              "componenteAudibleMasFuerteHz": 12000,
+              "componenteAudibleMasFuerteDb": -19.8
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 1.94,
+              "audibleRespectoADatosDb": -17,
+              "componenteAudibleMasFuerteHz": 15000,
+              "componenteAudibleMasFuerteDb": -20.6
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 0.63,
+              "audibleRespectoADatosDb": -22,
+              "componenteAudibleMasFuerteHz": 17997,
+              "componenteAudibleMasFuerteDb": -25.6
+            }
+          ]
+        }
+      }
+    },
+    "sawtooth": {
+      "nombre": "diente de sierra",
+      "porTasa": {
+        "44100": {
+          "amplitudDePico": 0.1225,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 35,
+              "total": 38,
+              "tasaErrorSimbolo": 0.0789
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 172,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0947
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 51,
+              "total": 190,
+              "tasaErrorSimbolo": 0.7316
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 20,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8947
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 5,
+              "total": 190,
+              "tasaErrorSimbolo": 0.9737
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 36.43,
+              "audibleRespectoADatosDb": -2.4,
+              "componenteAudibleMasFuerteHz": 7101,
+              "componenteAudibleMasFuerteDb": -8.8
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 35.89,
+              "audibleRespectoADatosDb": -2.5,
+              "componenteAudibleMasFuerteHz": 4899,
+              "componenteAudibleMasFuerteDb": -8.7
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 37.53,
+              "audibleRespectoADatosDb": -2.2,
+              "componenteAudibleMasFuerteHz": 4099,
+              "componenteAudibleMasFuerteDb": -8.7
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 31.37,
+              "audibleRespectoADatosDb": -3.4,
+              "componenteAudibleMasFuerteHz": 2099,
+              "componenteAudibleMasFuerteDb": -8.9
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 25.33,
+              "audibleRespectoADatosDb": -4.7,
+              "componenteAudibleMasFuerteHz": 100,
+              "componenteAudibleMasFuerteDb": -9.4
+            }
+          ]
+        },
+        "48000": {
+          "amplitudDePico": 0.1224,
+          "decodificacion": [
+            {
+              "ganancia": 1,
+              "snrDb": null,
+              "correctos": 38,
+              "total": 38,
+              "tasaErrorSimbolo": 0
+            },
+            {
+              "ganancia": 0.1,
+              "snrDb": -12.2,
+              "correctos": 185,
+              "total": 190,
+              "tasaErrorSimbolo": 0.0263
+            },
+            {
+              "ganancia": 0.06,
+              "snrDb": -16.7,
+              "correctos": 65,
+              "total": 190,
+              "tasaErrorSimbolo": 0.6579
+            },
+            {
+              "ganancia": 0.05,
+              "snrDb": -18.2,
+              "correctos": 27,
+              "total": 190,
+              "tasaErrorSimbolo": 0.8579
+            },
+            {
+              "ganancia": 0.04,
+              "snrDb": -20.2,
+              "correctos": 10,
+              "total": 190,
+              "tasaErrorSimbolo": 0.9474
+            }
+          ],
+          "espectro": [
+            {
+              "frecuenciaHz": 18500,
+              "energiaAudiblePorcentaje": 33.09,
+              "audibleRespectoADatosDb": -3.1,
+              "componenteAudibleMasFuerteHz": 11001,
+              "componenteAudibleMasFuerteDb": -9.3
+            },
+            {
+              "frecuenciaHz": 19600,
+              "energiaAudiblePorcentaje": 35.88,
+              "audibleRespectoADatosDb": -2.5,
+              "componenteAudibleMasFuerteHz": 8801,
+              "componenteAudibleMasFuerteDb": -8.9
+            },
+            {
+              "frecuenciaHz": 20000,
+              "energiaAudiblePorcentaje": 36.35,
+              "audibleRespectoADatosDb": -2.4,
+              "componenteAudibleMasFuerteHz": 8001,
+              "componenteAudibleMasFuerteDb": -9
+            },
+            {
+              "frecuenciaHz": 21000,
+              "energiaAudiblePorcentaje": 35.6,
+              "audibleRespectoADatosDb": -2.6,
+              "componenteAudibleMasFuerteHz": 6000,
+              "componenteAudibleMasFuerteDb": -8.6
+            },
+            {
+              "frecuenciaHz": 22000,
+              "energiaAudiblePorcentaje": 31.85,
+              "audibleRespectoADatosDb": -3.3,
+              "componenteAudibleMasFuerteHz": 3999,
+              "componenteAudibleMasFuerteDb": -9.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

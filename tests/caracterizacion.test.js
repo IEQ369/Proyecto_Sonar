@@ -188,3 +188,13 @@ test('con zona muerta el candidato pierde el símbolo en vez de equivocarlo', ()
     assert.equal(medir(30).equivocados, 0);
     assert.ok(medir(30).perdidos > 0);
 });
+
+test('observarTono acepta otras formas de onda y por defecto usa la senoidal', () => {
+    const base = { frecuenciaHz: 19000, semilla: 3 };
+
+    assert.deepEqual(observarTono(base), observarTono({ ...base, tipo: 'sine' }));
+    assert.notDeepEqual(
+        observarTono({ ...base, tipo: 'square' }).map((d) => d.magnitud),
+        observarTono(base).map((d) => d.magnitud)
+    );
+});
