@@ -33,7 +33,20 @@ Requisitos: Python 3 para servir la interfaz y un navegador con Web Audio API.
 
 2. Abrir http://localhost:8000/ para mensajes, http://localhost:8000/archivos para archivos, http://localhost:8000/archivos_v2/ para el protocolo de archivos nuevo o http://localhost:8000/laboratorio/ para la herramienta de medición.
 
-El servidor sirve archivos estáticos; no procesa las señales ni los datos transmitidos. En otro dispositivo, el acceso por HTTP mediante la IP de la laptop puede cargar la página, pero el permiso del micrófono normalmente exige un contexto seguro, como HTTPS. Por ello, que la página abra en un celular no implica que pueda recibir audio.
+El servidor sirve archivos estáticos; no procesa las señales ni los datos transmitidos.
+
+### Desde un teléfono
+
+El navegador solo permite el micrófono en `localhost` o por HTTPS. Para probar con un teléfono en la misma red Wi-Fi:
+
+1. Iniciar el servidor con HTTPS:
+
+       python3 src/web/backend/servidor_estatico.py --https
+
+2. Abrir en el teléfono la dirección que imprime el servidor (`https://<IP-de-la-laptop>:8443/`).
+3. El navegador avisará de que el certificado no es de confianza: es un certificado autofirmado generado en `.certificados/` (no se sube a git). Aceptar la advertencia para continuar.
+
+Requiere `openssl` para generar el certificado la primera vez. `nginx.conf` queda como alternativa para un servidor permanente.
 
 ## Pruebas y experimentos
 
