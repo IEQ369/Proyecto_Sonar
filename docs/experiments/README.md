@@ -41,7 +41,8 @@ costo para el repositorio.
 - [E006 — Tamaño de FFT y zona muerta](E006-fft-y-zona-muerta/README.md)
 - [E007 — Primera medición física: tonos aislados](E007-medicion-fisica/README.md) — herramienta lista; medición por aire pendiente
 - [E008 — Protocolo de archivos V2 de extremo a extremo](E008-archivos-v2/README.md)
+- [E009 — Forma de onda: decodificación y energía audible](E009-forma-de-onda/README.md)
 
-E003 a E006 y E008 guardan resultados sin fecha ni versión de Node: la misma
+E003 a E006, E008 y E009 guardan resultados sin fecha ni versión de Node: la misma
 versión del código produce el mismo archivo, y CI falla si no coinciden.
 Ejecutar todos: `npm run experiments`.

@@ -1743,3 +1743,14 @@ Nyquist y el candidato. Después, E3-004 (tamaño de FFT).
 - **Límites:** nada probado por aire; el reenvío es manual.
 - `npm test`: 107 pruebas aprobadas.
 
+## 2026-11-29 — E009: forma de onda (E3-007)
+
+- Con la misma energía, ninguna forma decodifica mejor que la senoidal.
+- Cuadrada y diente de sierra dejan entre el 18 % y el 36 % de su energía en
+  la banda audible: sus armónicos superan Nyquist y se pliegan por debajo de
+  18 kHz. La senoidal no deja nada.
+- **Concepto aprendido:** generar una onda muestra a muestra no limita su
+  banda; lo que pasa de Nyquist no desaparece, se pliega.
+- No se cambió nada: confirma que la senoidal actual es la elección correcta.
+- Con esto queda completa la parte digital de M3.
+
