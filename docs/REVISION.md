@@ -1,6 +1,6 @@
 # Guía de revisión — caracterización digital (2026-11-17)
 
-Este documento acompaña la rama `claude/proyecto-grande-recomendaciones-241b1t`.
+Este documento resume la caracterización digital de V1 Clean (E003–E006).
 Resume qué cambió, qué se comprobó y qué te toca decidir. Los detalles y las
 cifras completas están en cada experimento.
 
