@@ -58,3 +58,6 @@ Thumbs.db
 
 # Carpeta histórica externa al núcleo actual
 chirp/
+
+# Certificados locales para servir por HTTPS
+.certificados/

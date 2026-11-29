@@ -36,9 +36,9 @@ Volver a analizar una captura: `node scripts/analizar_medicion.js captura.json`.
 Solo con dispositivos propios, a volumen moderado. Algunas personas y animales
 perciben estas frecuencias.
 
-1. Iniciar el servidor (`python3 src/web/backend/servidor_estatico.py`) y abrir
-   `/laboratorio/` en los dos equipos. El micrófono exige un contexto seguro:
-   `localhost` o HTTPS (ver `nginx.conf`).
+1. Iniciar el servidor con `python3 src/web/backend/servidor_estatico.py --https`
+   y abrir `/laboratorio/` en los dos equipos con la dirección que imprime. El
+   micrófono exige `localhost` o HTTPS; ver «Desde un teléfono» en el README.
 2. Colocar los equipos a una distancia medida (empezar por 30 cm), sin moverlos.
 3. En el receptor, anotar equipos, distancia, volumen y lugar; pulsar
    **INICIAR CAPTURA**.
