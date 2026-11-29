@@ -8,6 +8,60 @@
 
 ---
 
+# 0. Mapa del código (noviembre de 2026)
+
+Esta sección resume el estado actual. **El resto del documento describe la base
+de agosto de 2026** (`bf3f14c`) y se conserva como referencia histórica.
+
+## Pantallas
+
+| Ruta | Archivos | Qué hace |
+|---|---|---|
+| `/` | `templates/index.html`, `static/js/app.js`, `emisor_ultrasonico.js` | Mensajes de texto (V1 Clean) |
+| `/archivos` | `archivos/templates/index.html`, `archivos/static/js/*` | Archivos, protocolo original (1 bit por tono) |
+| `/archivos_v2/` | `archivos_v2/*` | Archivos por paquetes con reenvío (E008) |
+| `/laboratorio/` | `laboratorio/*` | Medición física con tonos aislados (E007) |
+
+`templates/emisor.html` y `templates/receptor.html` no tienen ruta ni se
+cargan desde ningún módulo (ver CODE-002 en `AUDITORIA.md`).
+
+## Lógica sin navegador (`static/js/core/`)
+
+Se puede probar en Node; las pantallas solo la conectan con Web Audio.
+
+| Módulo | Responsabilidad |
+|---|---|
+| `receptor_mensajes_core.js` | Máquina de estados del receptor de mensajes |
+| `metricas_mensajes.js` | Distancia de edición y tasa de error de símbolo |
+| `medicion_fisica.js` | Análisis de cuadros y capturas de `/laboratorio/` |
+| `trama_archivos.js` | Paquetes de archivos V2 con CRC16, y CRC32 |
+| `modem_mfsk.js` | Módem de 16 tonos sin reloj y su demodulador |
+| `transferencia_archivos.js` | Bloques numerados, reensamblado y lista de faltantes |
+
+## Simulación (`static/js/simulacion/`)
+
+| Módulo | Responsabilidad |
+|---|---|
+| `canal_simulado.js` | Ganancia y ruido uniforme con semilla |
+| `simulador_mensajes.js`, `emisor_mensajes_sintetico.js`, `detector_tonos_referencia.js` | Mensajes de extremo a extremo (E001) |
+| `caracterizacion.js` | Regiones de decisión, réplica del `AnalyserNode` y medición por sistema (E003–E006, E009) |
+| `mapa_candidato_v2.js` | Mapa de mensajes candidato, no adoptado (E005) |
+| `simulador_archivos.js` | Archivos V2 de extremo a extremo con suavizado del analizador (E008) |
+
+## Compartido
+
+- `protocolo_ultrasonico.js`: mapa de frecuencias y tiempos de mensajes.
+- `generador_onda.js`: síntesis de tonos, usada por todas las pantallas.
+- `backend/servidor_estatico.py`: servidor local, con `--https` para teléfonos.
+
+## Experimentos y pruebas
+
+- `scripts/run_e00N.js` ejecuta cada experimento; `npm run experiments`, todos.
+- `tests/`: pruebas con `node --test`; CI las ejecuta con Node 22 y 24.
+- `docs/experiments/`: pregunta, método, resultados y límites de cada uno.
+
+---
+
 # 1. Qué es SONAR actualmente
 
 SONAR es un proyecto experimental de **ciberseguridad y comunicaciones acústicas software-only** que utiliza el subsistema de audio ya presente en dispositivos comunes para explorar canales de información no convencionales mediante tonos de alta frecuencia / near-ultrasonic.

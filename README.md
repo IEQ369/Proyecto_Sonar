@@ -89,7 +89,7 @@ Ninguna distancia de alcance o tasa de éxito físico está validada como garant
 
 ## Documentación
 
-- [Arquitectura y funcionamiento](docs/ARQUITECTURA.md) — descripción de la base histórica, previa a los últimos cambios de V1 Clean.
+- [Arquitectura y funcionamiento](docs/ARQUITECTURA.md) — empieza con un mapa del código actual; el resto describe la base de agosto de 2026.
 - [Auditoría técnica](docs/AUDITORIA.md) — problemas comprobados y evidencia.
 - [Roadmap](docs/ROADMAP.md) — dirección y límites del proyecto.
 - [Experimentos](docs/experiments/README.md) — configuraciones y resultados reproducibles.

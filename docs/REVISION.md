@@ -50,6 +50,10 @@ Todo es **simulación digital**; nada de esto demuestra rendimiento por aire.
     aceptó un bloque dañado. Es unas 1,7 veces más rápido que el anterior, no
     las seis veces que estimaba el plan. No está probado por aire.
     ([E008](experiments/E008-archivos-v2/README.md))
+11. **La senoidal es la forma de onda correcta.** Con la misma energía decodifica
+    mejor que las demás, y cuadrada o diente de sierra dejan entre el 18 % y el
+    36 % de su energía en la banda audible por aliasing.
+    ([E009](experiments/E009-forma-de-onda/README.md))
 
 ## Qué cambió en el repositorio
 
@@ -133,6 +137,9 @@ desde la interfaz principal. La pantalla `/archivos_v2/` también es nueva; la
 ## Siguientes pasos sugeridos
 
 1. Ejecutar E007 con dos dispositivos propios: la herramienta y el protocolo ya
-   están listos. Es lo que desbloquea las decisiones 0, 3 y 4.
-2. Medir una suma de verificación por mensaje como alternativa a la zona muerta.
-3. E3-007 (forma de onda) y la parte de E3-004 que depende del navegador.
+   están listos, y `servidor_estatico.py --https` permite usar un teléfono. Es
+   lo que desbloquea las decisiones 0, 3 y 4.
+2. Probar `/archivos_v2/` por aire entre los mismos dos dispositivos.
+3. Medir una suma de verificación por mensaje como alternativa a la zona muerta.
+4. La parte de E3-004 que depende del navegador (tamaño de FFT en el
+   `AnalyserNode` real).
