@@ -1,6 +1,6 @@
-# Guía de revisión — caracterización digital (2026-11-17)
+# Guía de revisión — trabajo de noviembre de 2026
 
-Acompaña la caracterización digital de V1 Clean (E003–E006).
+Acompaña la caracterización digital de V1 Clean, la medición física y el protocolo de archivos V2.
 Resume qué cambió, qué se comprobó y qué te toca decidir. Los detalles y las
 cifras completas están en cada experimento.
 
